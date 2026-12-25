@@ -4,14 +4,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Anusha's portfolio showcasing projects in Data Science, Analytics, Python Development and Machine Learning.">
-    <title>Anusha | Data Science & Technology Portfolio</title>
+    <meta name="description" content="Anusha's portfolio showcasing projects in Data Science, Data Analytics, Machine Learning and Python Development.">
+    <title>Anusha | Portfolio</title>
     <link rel="stylesheet" href="style.css">
+
+    <!-- Ensures project links are always visible -->
+    <style>
+        .project-links {
+            display: flex !important;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+            align-items: center;
+        }
+
+        .project-links a {
+            display: inline-flex !important;
+            align-items: center;
+            justify-content: center;
+            visibility: visible !important;
+            opacity: 1 !important;
+            text-decoration: none !important;
+            padding: 10px 16px;
+            border: 1px solid currentColor;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .project-links a:hover {
+            transform: translateY(-2px);
+        }
+
+        .project-card {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card .project-links {
+            margin-top: auto;
+            padding-top: 20px;
+        }
+    </style>
 </head>
 
 <body>
 
-    <!-- Navigation -->
+    <!-- NAVIGATION -->
     <header>
         <nav class="navbar">
             <a href="#home" class="logo">Anusha<span>.</span></a>
@@ -35,11 +75,13 @@
 
     <main>
 
-        <!-- Home -->
+        <!-- HOME -->
         <section id="home" class="hero">
             <div class="hero-content">
                 <p class="hero-subtitle">HELLO, I'M</p>
+
                 <h1>Anusha<span>.</span></h1>
+
                 <h2>Data Science Enthusiast | Python Developer | Analytics</h2>
 
                 <p>
@@ -55,19 +97,24 @@
 
                 <div class="social-links">
                     <a href="https://github.com/ravillaanusha0-cloud"
-                       target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- About -->
+
+        <!-- ABOUT -->
         <section id="about" class="about section">
+
             <div class="section-heading">
                 <p class="section-label">GET TO KNOW ME</p>
                 <h2>About <span>Me</span></h2>
             </div>
 
             <div class="about-content">
+
                 <div class="about-text">
                     <p>
                         I am a 2026 BSc Computer Science graduate with
@@ -97,6 +144,7 @@
                 </div>
 
                 <div class="about-details">
+
                     <div class="detail-item">
                         <h3>Education</h3>
                         <p>BSc Computer Science and Mathematics</p>
@@ -116,12 +164,15 @@
                         <h3>Interests</h3>
                         <p>Data Science, AI/ML, Analytics and Python Development</p>
                     </div>
+
                 </div>
             </div>
         </section>
 
-        <!-- Skills -->
+
+        <!-- SKILLS -->
         <section id="skills" class="skills section">
+
             <div class="section-heading">
                 <p class="section-label">WHAT I WORK WITH</p>
                 <h2>Technical <span>Skills</span></h2>
@@ -193,18 +244,25 @@
             </div>
         </section>
 
-        <!-- Projects -->
+
+        <!-- PROJECTS -->
         <section id="projects" class="projects section">
+
             <div class="section-heading">
                 <p class="section-label">WHAT I'VE BUILT</p>
                 <h2>Featured <span>Projects</span></h2>
-                <p>Practical projects demonstrating my technical and analytical skills.</p>
+                <p>
+                    Practical projects demonstrating my technical
+                    and analytical skills.
+                </p>
             </div>
 
             <div class="projects-grid">
 
-                <!-- Project 01 -->
+
+                <!-- 01 XENTA -->
                 <article class="project-card featured">
+
                     <div class="project-top">
                         <span class="project-number">01</span>
                         <span class="project-type">Data Analytics</span>
@@ -213,6 +271,7 @@
                     <div class="project-visual">📊</div>
 
                     <h3>XENTA – Payment Intelligence</h3>
+
                     <p>
                         A payment intelligence project using SQL and SQLite
                         to analyze customer transactions, payment performance
@@ -228,16 +287,23 @@
                     </div>
 
                     <div class="project-links">
-                        <a href="https://github.com/ravillaanusha0-cloud/XENTA-Payment-Intelligence"
-                           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="https://github.com/ravillaanusha0-cloud/XENTA-Payment-Intelligence.git"
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
 
                         <a href="https://xenta-payment-intelligence-6gkmgmak8ppmryp9jdjwhs.streamlit.app/"
-                           target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                           target="_blank" rel="noopener noreferrer">
+                            Live Demo ↗
+                        </a>
                     </div>
+
                 </article>
 
-                <!-- Project 02 -->
+
+                <!-- 02 PREDICTIVE MAINTENANCE -->
                 <article class="project-card">
+
                     <div class="project-top">
                         <span class="project-number">02</span>
                         <span class="project-type">Machine Learning</span>
@@ -246,6 +312,7 @@
                     <div class="project-visual">⚙️</div>
 
                     <h3>Predictive Maintenance Intelligence</h3>
+
                     <p>
                         An industrial predictive maintenance application
                         that analyzes machine sensor data and identifies
@@ -263,15 +330,22 @@
 
                     <div class="project-links">
                         <a href="https://github.com/ravillaanusha0-cloud/PredictiveMaintenanceIntelligence"
-                           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
 
                         <a href="https://predictivemaintenanceintelligence-kcw6e49a4qnopne6qbdtkq.streamlit.app/"
-                           target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                           target="_blank" rel="noopener noreferrer">
+                            Live Demo ↗
+                        </a>
                     </div>
+
                 </article>
 
-                <!-- Project 03 -->
+
+                <!-- 03 PAYMENT SUCCESS DASHBOARD -->
                 <article class="project-card">
+
                     <div class="project-top">
                         <span class="project-number">03</span>
                         <span class="project-type">Business Analytics</span>
@@ -280,6 +354,7 @@
                     <div class="project-visual">💳</div>
 
                     <h3>Payment Success Rate Dashboard</h3>
+
                     <p>
                         An interactive payment analytics dashboard designed
                         to explore transaction success rates and payment
@@ -296,15 +371,22 @@
 
                     <div class="project-links">
                         <a href="https://github.com/ravillaanusha0-cloud"
-                           target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub Profile ↗
+                        </a>
 
                         <a href="https://payment-success-analytics-jhodj3mtqgs3e4rz5p7jts.streamlit.app/"
-                           target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                           target="_blank" rel="noopener noreferrer">
+                            Live Demo ↗
+                        </a>
                     </div>
+
                 </article>
 
-                <!-- Project 04 -->
+
+                <!-- 04 CINEMUSE -->
                 <article class="project-card">
+
                     <div class="project-top">
                         <span class="project-number">04</span>
                         <span class="project-type">Recommendation System</span>
@@ -313,6 +395,7 @@
                     <div class="project-visual">🎬</div>
 
                     <h3>CineMuse</h3>
+
                     <p>
                         An interactive movie recommendation application
                         that uses content-based filtering to recommend
@@ -330,15 +413,22 @@
 
                     <div class="project-links">
                         <a href="https://github.com/ravillaanusha0-cloud/CineMuse"
-                           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
 
                         <a href="https://cinemuse-4hdafnajlbhff7rg8hhskc.streamlit.app/"
-                           target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                           target="_blank" rel="noopener noreferrer">
+                            Live Demo ↗
+                        </a>
                     </div>
+
                 </article>
 
-                <!-- Project 05 -->
+
+                <!-- 05 RETAIL SALES -->
                 <article class="project-card">
+
                     <div class="project-top">
                         <span class="project-number">05</span>
                         <span class="project-type">Data Visualization</span>
@@ -347,6 +437,7 @@
                     <div class="project-visual">🛍️</div>
 
                     <h3>Retail Sales Analytics</h3>
+
                     <p>
                         A retail analytics project focused on exploring
                         sales performance, revenue trends and business
@@ -363,12 +454,17 @@
 
                     <div class="project-links">
                         <a href="https://github.com/ravillaanusha0-cloud"
-                           target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub Profile ↗
+                        </a>
                     </div>
+
                 </article>
 
-                <!-- Project 06 -->
+
+                <!-- 06 SENTIMENT ANALYSIS -->
                 <article class="project-card">
+
                     <div class="project-top">
                         <span class="project-number">06</span>
                         <span class="project-type">NLP / Sentiment Analysis</span>
@@ -377,6 +473,7 @@
                     <div class="project-visual">💬</div>
 
                     <h3>Mobile Review Sentiment Analysis</h3>
+
                     <p>
                         A sentiment analysis application that processes
                         mobile product reviews and classifies customer
@@ -393,15 +490,22 @@
 
                     <div class="project-links">
                         <a href="https://github.com/ravillaanusha0-cloud"
-                           target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub Profile ↗
+                        </a>
 
                         <a href="https://sentimentanalysis-fzcdycqkzp3mf7kegyzmgo.streamlit.app/"
-                           target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                           target="_blank" rel="noopener noreferrer">
+                            Live Demo ↗
+                        </a>
                     </div>
+
                 </article>
 
-                <!-- Project 07 -->
+
+                <!-- 07 INVISIBILITY CLOAK -->
                 <article class="project-card">
+
                     <div class="project-top">
                         <span class="project-number">07</span>
                         <span class="project-type">Computer Vision</span>
@@ -410,6 +514,7 @@
                     <div class="project-visual">🪄</div>
 
                     <h3>Invisibility Cloak</h3>
+
                     <p>
                         A computer vision project using image processing
                         and color detection techniques to create an
@@ -425,15 +530,20 @@
 
                     <div class="project-links">
                         <a href="https://github.com/ravillaanusha0-cloud/invisibility-cloak"
-                           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
                     </div>
+
                 </article>
 
             </div>
         </section>
 
-        <!-- Experience and Education -->
+
+        <!-- EXPERIENCE -->
         <section id="experience" class="experience section">
+
             <div class="section-heading">
                 <p class="section-label">MY JOURNEY</p>
                 <h2>Experience & <span>Education</span></h2>
@@ -488,14 +598,17 @@
             </div>
         </section>
 
-        <!-- Contact -->
+
+        <!-- CONTACT -->
         <section id="contact" class="contact section">
+
             <div class="section-heading">
                 <p class="section-label">LET'S CONNECT</p>
                 <h2>Get In <span>Touch</span></h2>
             </div>
 
             <div class="contact-content">
+
                 <p>
                     I am open to entry-level opportunities, internships
                     and collaborations in Data Science, Data Analytics,
@@ -503,21 +616,19 @@
                 </p>
 
                 <div class="contact-links">
-                    <a href="mailto:jampulaanusha12@gmail.com">
-                        Email Me ↗
-                    </a>
-
                     <a href="https://github.com/ravillaanusha0-cloud"
                        target="_blank" rel="noopener noreferrer">
                         GitHub ↗
                     </a>
                 </div>
+
             </div>
         </section>
 
     </main>
 
-    <!-- Footer -->
+
+    <!-- FOOTER -->
     <footer class="footer">
         <p>Designed & Built by Anusha</p>
         <p>© 2026 Anusha. All rights reserved.</p>
