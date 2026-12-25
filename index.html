@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Anusha Ravilla's portfolio across Data Analytics, Data Science and AI/ML.">
   <meta name="theme-color" content="#0b0e12">
+  <meta name="description" content="Anusha Ravilla - Computer Science graduate exploring Data Analytics, Data Science and AI/ML.">
   <title>Anusha Ravilla | Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,307 +17,185 @@
 </head>
 
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-
   <header class="site-header">
-    <a class="brand" href="#home">
-      <span class="brand-mark">A</span>
-      <span>ANUSHA<span class="brand-dot">.</span></span>
-    </a>
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home">ANUSHA<span>.</span></a>
 
-    <button class="menu-toggle" aria-label="Toggle navigation"
-            aria-expanded="false">
-      <span></span>
-      <span></span>
-    </button>
+      <button class="menu-toggle" aria-label="Toggle navigation"
+              aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
 
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact" class="nav-contact">Contact ↗</a>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="nav-contact">Contact ↗</a>
+      </div>
     </nav>
   </header>
 
   <main>
-    <!-- HERO -->
-    <section class="hero section-wrap" id="home">
+    <section class="hero container" id="home">
       <div class="hero-content">
-        <p class="eyebrow">
-          <span class="status-dot"></span>
-          OPEN TO ENTRY-LEVEL OPPORTUNITIES
-        </p>
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
 
-        <p class="hero-intro">HELLO, I'M ANUSHA RAVILLA</p>
-
-        <h1 id="hero-title">
-          Turning data into
-          <span>meaningful decisions.</span>
+        <h1>Hi, I'm <span>Anusha</span><br>
+          <span class="hero-role" id="hero-role">Computer Science Graduate</span>
         </h1>
 
         <p class="hero-description" id="hero-description">
-          A Computer Science and Mathematics graduate exploring data
-          analytics, data science and intelligent applications through
-          practical projects.
+          A curious Computer Science graduate passionate about turning data
+          into insights and building intelligent solutions through technology.
         </p>
 
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">
-            Explore my work <span>↘</span>
-          </a>
-          <a class="button button-secondary"
-             href="mailto:ravillaanusha88@gmail.com">
-            Let's connect <span>↗</span>
-          </a>
+          <a href="#projects" class="btn btn-primary">Explore my work ↗</a>
+          <a href="#contact" class="btn btn-outline">Let's connect</a>
         </div>
 
         <div class="hero-meta">
-          <span>B.Sc. Computer Science & Mathematics</span>
-          <span class="meta-dot"></span>
-          <span>CGPA 8.87 / 10</span>
-          <span class="meta-dot"></span>
-          <span>Bengaluru, India</span>
+          <span>📍 Bengaluru, India</span>
+          <span>🎓 BSc Computer Science</span>
         </div>
       </div>
 
       <div class="hero-visual">
-        <div class="profile-frame">
-          <div class="profile-placeholder">
+        <div class="photo-frame">
+          <img
+            class="profile-photo"
+            src="assets/profile.jpg"
+            alt="Anusha Ravilla"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+          <div class="photo-fallback">
             <span>AR</span>
-            <small>PROFILE PHOTO</small>
-          </div>
-          <span class="frame-corner top-left"></span>
-          <span class="frame-corner bottom-right"></span>
-        </div>
-
-        <div class="floating-note">
-          <span class="note-symbol">✳</span>
-          <div>
-            <strong>Curious by nature.</strong>
-            <small>Building, learning, improving.</small>
+            <small>Add your profile photo</small>
           </div>
         </div>
-
-        <p class="portfolio-index">PORTFOLIO / 2026</p>
+        <div class="photo-decoration"></div>
+        <div class="floating-tag">Building. Learning. Growing.</div>
       </div>
     </section>
 
-    <!-- CAREER SELECTOR -->
-    <section class="career-section section-wrap" id="career">
-      <div class="section-topline">
-        <span>01 / CAREER FOCUS</span>
-        <span>CHOOSE A VIEW</span>
-      </div>
-
+    <section class="career-section container" aria-label="Career focus">
       <div class="career-heading">
-        <div>
-          <p class="eyebrow">A PORTFOLIO THAT ADAPTS</p>
-          <h2>Explore by <span>career path.</span></h2>
-        </div>
-
-        <p class="career-hint">
-          Select a career focus to tailor the skills, projects and
-          experience displayed below. Choose All Areas to see everything.
-        </p>
+        <p class="section-kicker">EXPLORE MY PROFILE</p>
+        <h2>Choose a career focus</h2>
+        <p>Select a track to explore the relevant parts of my portfolio.</p>
       </div>
 
-      <div class="career-tabs" role="group"
-           aria-label="Filter portfolio by career">
-        <button class="career-tab active" data-focus="all"
-                aria-pressed="true">
-          <span class="tab-number">00</span>
-          All Areas
-          <span class="tab-arrow">↗</span>
-        </button>
-
-        <button class="career-tab" data-focus="data-analyst"
-                aria-pressed="false">
-          <span class="tab-number">01</span>
-          Data Analyst
-          <span class="tab-arrow">↗</span>
-        </button>
-
-        <button class="career-tab" data-focus="data-scientist"
-                aria-pressed="false">
-          <span class="tab-number">02</span>
-          Data Scientist
-          <span class="tab-arrow">↗</span>
-        </button>
-
-        <button class="career-tab" data-focus="ai-ml"
-                aria-pressed="false">
-          <span class="tab-number">03</span>
-          AI/ML Engineer
-          <span class="tab-arrow">↗</span>
-        </button>
+      <div class="career-tabs" role="group" aria-label="Career focus selector">
+        <button class="career-tab active" data-focus="all" aria-pressed="true">All</button>
+        <button class="career-tab" data-focus="data-analyst" aria-pressed="false">Data Analyst</button>
+        <button class="career-tab" data-focus="data-scientist" aria-pressed="false">Data Scientist</button>
+        <button class="career-tab" data-focus="ai-ml" aria-pressed="false">AI/ML Engineer</button>
       </div>
-
-      <p class="filter-status" id="filter-status" aria-live="polite">
-        Showing the complete portfolio.
-      </p>
     </section>
 
-    <!-- ABOUT -->
-    <section class="content-section section-wrap" id="about">
-      <div class="section-topline">
-        <span>02 / ABOUT</span>
-        <span>THE PERSON BEHIND THE WORK</span>
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="section-kicker">01 / ABOUT</p>
+        <h2 id="about-heading">A little about me<span>.</span></h2>
       </div>
 
-      <div class="about-grid">
-        <h2 id="about-title">
-          Analytical thinking.<br>
-          <span>Practical building.</span>
-        </h2>
-
-        <div class="about-copy">
-          <p id="about-copy">
-            I am a 2026 B.Sc. Computer Science and Mathematics graduate
-            from NMKRV College for Women, Bangalore University. I enjoy
-            working with data, solving problems and building useful
-            applications.
+      <div class="about-card">
+        <div>
+          <p id="about-description">
+            I'm a 2026 BSc Computer Science graduate with Mathematics as my
+            second major. I enjoy exploring data, solving problems and
+            developing practical technology projects.
           </p>
+        </div>
 
-          <p>
-            My work spans business dashboards, predictive modelling,
-            natural language processing and interactive Python
-            applications. I value clear documentation, thoughtful
-            testing and learning by building.
-          </p>
-
-          <div class="about-facts">
-            <div>
-              <strong>8.87/10</strong>
-              <small>Graduation CGPA</small>
-            </div>
-            <div>
-              <strong>3 years</strong>
-              <small>Sanskrit department topper</small>
-            </div>
-            <div>
-              <strong>8 projects</strong>
-              <small>Across 3 focus areas</small>
-            </div>
+        <div class="about-stats">
+          <div class="stat">
+            <strong>8.87</strong>
+            <span>CGPA / 10</span>
+          </div>
+          <div class="stat">
+            <strong>2026</strong>
+            <span>Graduate</span>
+          </div>
+          <div class="stat">
+            <strong>08</strong>
+            <span>Portfolio projects</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section class="content-section section-wrap" id="skills">
-      <div class="section-topline">
-        <span>03 / TOOLKIT</span>
-        <span id="skills-label">ALL CAREER AREAS</span>
-      </div>
-
+    <section class="section container" id="skills">
       <div class="section-heading">
-        <h2>Skills & <span>technologies.</span></h2>
-        <p id="skills-intro">
-          A practical toolkit developed through training and project work.
-        </p>
+        <p class="section-kicker">02 / EXPERTISE</p>
+        <h2>Skills & technologies<span>.</span></h2>
+        <p>Technologies and tools I have worked with.</p>
       </div>
 
       <div class="skills-grid" id="skills-grid"></div>
     </section>
 
-    <!-- PROJECTS -->
-    <section class="content-section section-wrap" id="projects">
-      <div class="section-topline">
-        <span>04 / SELECTED WORK</span>
-        <span id="projects-label">8 PROJECTS</span>
-      </div>
-
+    <section class="section container" id="projects">
       <div class="section-heading">
-        <h2>Projects that <span>show the process.</span></h2>
-        <p>
-          Practical work across analytics, machine learning and
-          application development.
-        </p>
+        <p class="section-kicker">03 / SELECTED WORK</p>
+        <h2>Projects that I've built<span>.</span></h2>
+        <p>Practical projects focused on solving real-world problems.</p>
       </div>
 
       <div class="projects-grid" id="projects-grid"></div>
     </section>
 
-    <!-- EXPERIENCE -->
-    <section class="content-section section-wrap" id="experience">
-      <div class="section-topline">
-        <span>05 / EXPERIENCE</span>
-        <span>LEARNING IN PRACTICE</span>
-      </div>
-
+    <section class="section container" id="experience">
       <div class="section-heading">
-        <h2>Experience & <span>training.</span></h2>
-        <p>Professional exposure, structured learning and achievements.</p>
+        <p class="section-kicker">04 / EXPERIENCE</p>
+        <h2>Learning through experience<span>.</span></h2>
       </div>
 
       <div class="timeline" id="experience-list"></div>
     </section>
 
-    <!-- EDUCATION -->
-    <section class="education-section section-wrap" id="education">
-      <div class="section-topline">
-        <span>06 / EDUCATION</span>
-        <span>ACADEMIC FOUNDATION</span>
+    <section class="section container" id="education">
+      <div class="section-heading">
+        <p class="section-kicker">05 / EDUCATION</p>
+        <h2>Academic background<span>.</span></h2>
       </div>
 
       <div class="education-card">
+        <div class="education-icon">🎓</div>
         <div>
-          <p class="eyebrow">2026 · GRADUATED</p>
-          <h2>B.Sc. Computer Science<br>& Mathematics</h2>
+          <h3>Bachelor of Science</h3>
+          <p>Computer Science with Mathematics as second major</p>
           <p>NMKRV College for Women · Bangalore University</p>
-        </div>
-
-        <div class="education-score">
-          <strong>8.87</strong>
-          <span>/ 10 CGPA</span>
+          <div class="education-meta">
+            <span>2026 Graduate</span>
+            <span>CGPA: 8.87 / 10</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="contact-section section-wrap" id="contact">
-      <div class="section-topline">
-        <span>07 / CONTACT</span>
-        <span>LET'S BUILD SOMETHING</span>
-      </div>
+    <section class="contact-section container" id="contact">
+      <div class="contact-card">
+        <p class="section-kicker">06 / GET IN TOUCH</p>
+        <h2>Have an opportunity?<br><span>Let's connect.</span></h2>
+        <p>I'm open to entry-level opportunities, internships and meaningful collaborations.</p>
 
-      <p class="eyebrow contact-eyebrow">
-        HAVE AN OPPORTUNITY OR AN IDEA?
-      </p>
-
-      <h2>Let's start a <span>conversation.</span></h2>
-
-      <a class="contact-email"
-         href="mailto:ravillaanusha88@gmail.com">
-        ravillaanusha88@gmail.com <span>↗</span>
-      </a>
-
-      <div class="social-links">
-        <a href="https://linkedin.com/in/anusha-ravilla-b083293a2"
-           target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-
-        <a href="https://github.com/ravillaanusha0-cloud"
-           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-
-        <a href="mailto:ravillaanusha88@gmail.com">Email ↗</a>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:ravillaanusha88@gmail.com">Email me ↗</a>
+          <a class="btn btn-outline" href="https://linkedin.com/in/anusha-ravilla-b083293a2" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="btn btn-outline" href="https://github.com/ravillaanusha0-cloud" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <a class="brand" href="#home">
-      <span class="brand-mark">A</span>
-      <span>ANUSHA<span class="brand-dot">.</span></span>
-    </a>
-
-    <span>
-      Designed & built with curiosity · ©
-      <span id="year"></span> Anusha Ravilla
-    </span>
-
-    <a href="#home">BACK TO TOP ↑</a>
+  <footer class="footer">
+    <div class="container footer-content">
+      <a class="brand" href="#home">ANUSHA<span>.</span></a>
+      <p>Designed & built with curiosity. © <span id="current-year"></span> Anusha Ravilla</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
   </footer>
 </body>
 </html>
