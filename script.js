@@ -1,499 +1,372 @@
 
-/* =========================================
-   ANUSHA PORTFOLIO
-   Career selector + dynamic portfolio content
-========================================= */
+"use strict";
 
-/* CAREER CONTENT */
+/* =========================================
+   1. CAREER CONTENT
+========================================= */
 
 const careerData = {
   all: {
-    title: "Turning data into <span>meaningful decisions.</span>",
+    role: "Computer Science Graduate",
     description:
-      "A Computer Science and Mathematics graduate exploring data analytics, data science and intelligent applications through practical projects.",
-    about:
-      "I am a 2026 B.Sc. Computer Science and Mathematics graduate from NMKRV College for Women, Bangalore University. I enjoy working with data, solving problems and building useful applications.",
-    skillsIntro:
-      "A practical toolkit developed through training and project work.",
-    skills: [
-      {
-        title: "Programming & Data",
-        items: ["Python", "SQL", "JavaScript", "Pandas", "NumPy"]
-      },
-      {
-        title: "Analytics & Databases",
-        items: ["Data Cleaning", "EDA", "Statistical Analysis", "MySQL", "Excel"]
-      },
-      {
-        title: "Machine Learning",
-        items: ["scikit-learn", "Classification", "Regression", "KNN", "Model Evaluation"]
-      },
-      {
-        title: "Deep Learning & NLP",
-        items: ["TensorFlow", "LSTM", "GRU", "DistilBERT", "TF-IDF"]
-      },
-      {
-        title: "Visualization & Apps",
-        items: ["Tableau", "Power BI", "Plotly", "Streamlit"]
-      },
-      {
-        title: "Development Tools",
-        items: ["Git", "GitHub", "Jupyter Notebook", "HTML", "CSS", "pytest"]
-      }
-    ]
+      "A curious Computer Science graduate passionate about turning data into insights and building intelligent solutions through technology.",
+    aboutHeading: "A little about me.",
+    aboutDescription:
+      "I'm a 2026 BSc Computer Science graduate with Mathematics as my second major. I enjoy exploring data, solving problems and developing practical technology projects."
   },
 
   "data-analyst": {
-    title: "Finding the story <span>behind the data.</span>",
+    role: "Aspiring Data Analyst",
     description:
-      "I use Python, SQL and visualization tools to explore data, investigate business questions and communicate findings through dashboards and reports.",
-    about:
-      "My analytics interests include data preparation, SQL-based investigation, exploratory analysis and business reporting. I enjoy turning raw datasets into clear dashboards and useful insights.",
-    skillsIntro:
-      "Analytics, reporting, data preparation and database tools.",
-    skills: [
-      {
-        title: "Programming & Querying",
-        items: ["Python", "SQL", "Pandas", "NumPy"]
-      },
-      {
-        title: "Data Analysis",
-        items: ["Data Cleaning", "EDA", "Statistical Analysis", "Data Validation"]
-      },
-      {
-        title: "Databases",
-        items: ["MySQL", "SQLite", "SQL Queries"]
-      },
-      {
-        title: "Reporting & Visualization",
-        items: ["Excel", "Tableau", "Power BI", "Plotly", "Dashboards"]
-      },
-      {
-        title: "Tools",
-        items: ["Jupyter Notebook", "Streamlit", "Git", "GitHub"]
-      }
-    ]
+      "Interested in transforming raw data into meaningful insights through data analysis, SQL, dashboards and visualisation.",
+    aboutHeading: "Data Analytics.",
+    aboutDescription:
+      "I enjoy working with data, exploring patterns, building dashboards and communicating insights that support better decisions."
   },
 
   "data-scientist": {
-    title: "Learning from data. <span>Building predictive models.</span>",
+    role: "Aspiring Data Scientist",
     description:
-      "I explore datasets, prepare features, build machine learning models and evaluate their performance through practical applications.",
-    about:
-      "My data science projects combine exploratory analysis, data preparation, model development and evaluation. I am especially interested in NLP, recommendation systems and predictive analytics.",
-    skillsIntro:
-      "Data preparation, modelling, evaluation and visualization.",
-    skills: [
-      {
-        title: "Programming & Data",
-        items: ["Python", "SQL", "Pandas", "NumPy"]
-      },
-      {
-        title: "Data Preparation",
-        items: ["EDA", "Data Cleaning", "Feature Engineering", "Preprocessing"]
-      },
-      {
-        title: "Machine Learning",
-        items: ["scikit-learn", "Classification", "Regression", "KNN"]
-      },
-      {
-        title: "Deep Learning & NLP",
-        items: ["TensorFlow", "LSTM", "BiLSTM", "GRU", "DistilBERT", "TF-IDF"]
-      },
-      {
-        title: "Evaluation & Visualization",
-        items: ["Model Evaluation", "Precision", "Recall", "Macro F1", "Plotly"]
-      },
-      {
-        title: "Tools",
-        items: ["Jupyter Notebook", "Streamlit", "Git", "GitHub"]
-      }
-    ]
+      "Interested in data exploration, statistical analysis, machine learning and developing predictive solutions.",
+    aboutHeading: "Data Science.",
+    aboutDescription:
+      "My interests include exploratory data analysis, statistical thinking, feature preparation and machine learning."
   },
 
   "ai-ml": {
-    title: "Building intelligent <span>solutions with Python.</span>",
+    role: "Aspiring AI/ML Engineer",
     description:
-      "I explore machine learning, deep learning and computer vision to turn ideas into practical, testable applications.",
-    about:
-      "I am interested in building intelligent applications using Python, machine learning and deep learning. My project work includes NLP classification, recommendation systems, predictive maintenance and computer vision.",
-    skillsIntro:
-      "Machine learning, deep learning and application development.",
-    skills: [
-      {
-        title: "Programming",
-        items: ["Python", "SQL", "JavaScript"]
-      },
-      {
-        title: "Machine Learning",
-        items: ["scikit-learn", "Classification", "Regression", "KNN"]
-      },
-      {
-        title: "Deep Learning & NLP",
-        items: ["TensorFlow", "LSTM", "BiLSTM", "GRU", "DistilBERT", "TF-IDF"]
-      },
-      {
-        title: "Data Processing",
-        items: ["Pandas", "NumPy", "Preprocessing", "Model Evaluation"]
-      },
-      {
-        title: "Application Development",
-        items: ["Streamlit", "Plotly", "HTML", "CSS"]
-      },
-      {
-        title: "Engineering Tools",
-        items: ["Git", "GitHub", "pytest", "Jupyter Notebook", "OpenCV"]
-      }
-    ]
+      "Interested in Python development, machine learning, computer vision and building practical intelligent applications.",
+    aboutHeading: "AI & Machine Learning.",
+    aboutDescription:
+      "I enjoy experimenting with intelligent systems, developing Python applications and exploring machine learning and computer vision."
   }
 };
 
 
-/* PROJECT DATA
-   Add a career tag to control which views display each project.
-*/
+/* =========================================
+   2. SKILLS
+========================================= */
+
+const skills = [
+  {
+    category: "Programming",
+    items: ["Python", "SQL", "HTML", "CSS", "JavaScript"],
+    focus: ["data-analyst", "data-scientist", "ai-ml"]
+  },
+  {
+    category: "Data Analysis",
+    items: ["Pandas", "NumPy", "Excel", "Data Cleaning", "EDA"],
+    focus: ["data-analyst", "data-scientist"]
+  },
+  {
+    category: "Data Visualisation",
+    items: ["Tableau", "Plotly", "Streamlit"],
+    focus: ["data-analyst", "data-scientist"]
+  },
+  {
+    category: "Databases",
+    items: ["SQL", "MySQL", "SQLite"],
+    focus: ["data-analyst", "data-scientist", "ai-ml"]
+  },
+  {
+    category: "Machine Learning",
+    items: ["Scikit-learn", "Regression", "Classification", "Model Evaluation"],
+    focus: ["data-scientist", "ai-ml"]
+  },
+  {
+    category: "AI & Deep Learning",
+    items: ["TensorFlow", "Computer Vision", "OpenCV"],
+    focus: ["ai-ml"]
+  },
+  {
+    category: "Development Tools",
+    items: ["Git", "GitHub", "VS Code", "Jupyter Notebook"],
+    focus: ["data-analyst", "data-scientist", "ai-ml"]
+  },
+  {
+    category: "Computer Science",
+    items: ["OOP", "Data Structures", "Algorithms"],
+    focus: ["data-scientist", "ai-ml"]
+  }
+];
+
+
+/* =========================================
+   3. PROJECTS
+========================================= */
 
 const projects = [
   {
-    name: "XENTA Payment Intelligence",
-    type: "Payment Analytics",
-    focus: ["data-analyst"],
+    number: "01",
+    title: "XENTA – Payment Intelligence",
     description:
-      "A payment intelligence project designed to explore payment performance and present transaction-related insights through an interactive application.",
+      "A payment intelligence project focused on analysing payment performance and presenting useful business insights through an interactive application.",
     tags: ["Python", "SQL", "SQLite", "Streamlit", "Plotly"],
-    github:
-      "https://github.com/ravillaanusha0-cloud/XENTA-Payment-Intelligence",
-    demo:
-      "https://xenta-payment-intelligence-6gkmgmak8ppmryp9jdjwhs.streamlit.app/"
-  },
-
-  {
-    name: "Predictive Maintenance Intelligence",
-    type: "Predictive Analytics",
-    focus: ["data-scientist", "ai-ml"],
-    description:
-      "An industrial predictive maintenance project using simulated machine sensor data, statistical anomaly detection, automated tests and an interactive dashboard.",
-    tags: ["Python", "Statistics", "Streamlit", "Plotly", "pytest"],
-    github:
-      "https://github.com/ravillaanusha0-cloud/PredictiveMaintenanceIntelligence",
-    demo:
-      "https://predictivemaintenanceintelligence-kcw6e49a4qnopne6qbdtkq.streamlit.app/"
-  },
-
-  {
-    name: "Payment Success Rate Dashboard",
-    type: "Business Dashboard",
     focus: ["data-analyst"],
-    description:
-      "An interactive payment success rate dashboard built to present payment performance information in a clear visual format.",
-    tags: ["Python", "Streamlit", "Data Analytics", "Dashboard"],
-    github: null,
-    demo:
-      "https://payment-success-analytics-jhodj3mtqgs3e4rz5p7jts.streamlit.app/"
+    demo: "https://xenta-payment-intelligence-6gkmgmak8ppmryp9jdjwhs.streamlit.app/",
+    github: "https://github.com/ravillaanusha0-cloud/XENTA-Payment-Intelligence"
   },
-
   {
-    name: "CineMuse",
-    type: "Recommendation System",
+    number: "02",
+    title: "Predictive Maintenance Intelligence",
+    description:
+      "An industrial machine monitoring project using simulated sensor data, statistical anomaly detection and an interactive dashboard.",
+    tags: ["Python", "Pandas", "Scikit-learn", "Streamlit", "Plotly"],
     focus: ["data-scientist", "ai-ml"],
-    description:
-      "A content-based movie recommendation application using TF-IDF vectorization and cosine similarity, with movie discovery features.",
-    tags: ["Python", "Pandas", "scikit-learn", "TF-IDF", "Streamlit"],
-    github:
-      "https://github.com/ravillaanusha0-cloud/CineMuse",
-    demo:
-      "https://cinemuse-4hdafnajlbhff7rg8hhskc.streamlit.app/"
+    demo: "https://predictivemaintenanceintelligence-kcw6e49a4qnopne6qbdtkq.streamlit.app/",
+    github: "https://github.com/ravillaanusha0-cloud/PredictiveMaintenanceIntelligence"
   },
-
   {
-    name: "Mobile Review Sentiment Analysis",
-    type: "NLP & Deep Learning",
+    number: "03",
+    title: "Payment Success Rate Dashboard",
+    description:
+      "An interactive dashboard designed to explore payment success performance and communicate key payment metrics.",
+    tags: ["Python", "Data Analysis", "Dashboard", "Streamlit"],
+    focus: ["data-analyst"],
+    demo: "https://payment-success-analytics-jhodj3mtqgs3e4rz5p7jts.streamlit.app/"
+  },
+  {
+    number: "04",
+    title: "CineMuse – Movie Recommendation",
+    description:
+      "A movie recommendation application using TF-IDF and cosine similarity to identify movies with similar content.",
+    tags: ["Python", "NLP", "TF-IDF", "Cosine Similarity", "Streamlit"],
     focus: ["data-scientist", "ai-ml"],
-    description:
-      "A sentiment analysis project using mobile app reviews to explore text preprocessing and compare machine learning and deep learning approaches.",
-    tags: ["Python", "NLP", "Machine Learning", "Deep Learning"],
-    github: null,
-    demo:
-      "https://sentimentanalysis-fzcdycqkzp3mf7kegyzmgo.streamlit.app/"
+    demo: "https://cinemuse-4hdafnajlbhff7rg8hhskc.streamlit.app/",
+    github: "https://github.com/ravillaanusha0-cloud/CineMuse"
   },
-
   {
-    name: "Retail Sales Analytics",
-    type: "Business Intelligence",
+    number: "05",
+    title: "Mobile Review Sentiment Analysis",
+    description:
+      "A sentiment analysis project exploring opinions and patterns in mobile application reviews.",
+    tags: ["Python", "NLP", "Sentiment Analysis"],
+    focus: ["data-scientist", "ai-ml"],
+    demo: "https://sentimentanalysis-fzcdycqkzp3mf7kegyzmgo.streamlit.app/"
+  },
+  {
+    number: "06",
+    title: "Retail Sales Analytics",
+    description:
+      "A retail analytics dashboard designed to explore sales performance and present business insights visually.",
+    tags: ["Data Analysis", "Tableau", "Data Visualisation"],
     focus: ["data-analyst", "data-scientist"],
-    description:
-      "A retail sales analysis project exploring sales performance and business trends, presented through an interactive Tableau dashboard.",
-    tags: ["Data Analysis", "Excel", "Tableau", "Business Intelligence"],
-    github: null,
-    demo:
-      "https://public.tableau.com/app/profile/r.anusha2337/viz/RetailSalesAnalyticsDashboard_17980143487270/RetailSalesPerformanceDashboard"
+    demo: "https://public.tableau.com/app/profile/r.anusha2337/viz/RetailSalesAnalyticsDashboard_17980143487270/RetailSalesPerformanceDashboard"
   },
-
   {
-    name: "Invisibility Cloak",
-    type: "Computer Vision",
+    number: "07",
+    title: "Invisibility Cloak",
+    description:
+      "A computer vision project using OpenCV to detect selected cloak colours and create an invisibility effect.",
+    tags: ["Python", "OpenCV", "Computer Vision"],
     focus: ["ai-ml"],
-    description:
-      "A computer vision project using OpenCV to detect selected cloak colours, with modular detection code and automated tests.",
-    tags: ["Python", "OpenCV", "NumPy", "Computer Vision", "pytest"],
-    github:
-      "https://github.com/ravillaanusha0-cloud/invisibility-cloak",
-    demo: null
+    github: "https://github.com/ravillaanusha0-cloud/invisibility-cloak"
   },
-
   {
-    name: "DataMind",
-    type: "CSV Analytics Tool",
-    focus: ["data-analyst", "data-scientist"],
+    number: "08",
+    title: "DataMind",
     description:
-      "A CSV analytics and prediction tool added to the portfolio to showcase data exploration and interactive analysis.",
-    tags: ["Data Analytics", "CSV", "JavaScript"],
-    github: null,
-    demo: null
+      "A data-focused portfolio project exploring analytical problem-solving and data-driven insights.",
+    tags: ["Data", "Analytics", "Problem Solving"],
+    focus: ["data-analyst", "data-scientist"]
   }
 ];
 
 
-/* EXPERIENCE AND ACHIEVEMENTS */
+/* =========================================
+   4. EXPERIENCE & TRAINING
+========================================= */
 
 const experience = [
   {
-    date: "DEC 2025 – JAN 2026",
     title: "Full Stack Python Intern",
-    organization: "Hope Foundation",
-    focus: ["all", "data-analyst", "data-scientist", "ai-ml"],
+    organisation: "Hope Foundation",
+    date: "December 2025 – January 2026",
     description:
-      "Completed a full stack Python internship, gaining practical exposure to Python development."
+      "Internship experience focused on Python and full-stack development.",
+    focus: ["all"]
   },
-
   {
-    date: "JUNE 2026",
     title: "Data Analytics Job Simulation",
-    organization: "Deloitte · Virtual Experience",
-    focus: ["data-analyst", "data-scientist"],
+    organisation: "Deloitte – Forage",
+    date: "June 2026",
     description:
-      "Completed a virtual job simulation focused on data analytics activities. This was a job simulation, not employment."
+      "Completed a virtual job simulation involving data analytics-related tasks.",
+    focus: ["data-analyst", "data-scientist"]
   },
-
   {
-    date: "COMPLETED · CERTIFICATE PENDING",
     title: "Data Science Training",
-    organization: "ExcelR",
-    focus: ["data-scientist", "ai-ml"],
+    organisation: "ExcelR",
+    date: "Completed",
     description:
-      "Completed Data Science training covering statistics, Python, machine learning, deep learning and MLOps."
-  },
-
-  {
-    date: "UNDERGRADUATE YEARS",
-    title: "Sanskrit Department Topper",
-    organization: "NMKRV College for Women",
-    focus: ["all", "data-analyst", "data-scientist", "ai-ml"],
-    description:
-      "Achieved department topper recognition across all three undergraduate years."
+      "Completed Data Science training covering data science and machine learning topics. Certificate pending.",
+    focus: ["data-scientist", "ai-ml"]
   }
 ];
 
 
-/* DISPLAY LABELS */
-
-const focusLabels = {
-  all: "All Areas",
-  "data-analyst": "Data Analyst",
-  "data-scientist": "Data Scientist",
-  "ai-ml": "AI/ML Engineer"
-};
-
-
-/* DOM ELEMENTS */
-
-const careerTabs = document.querySelectorAll(".career-tab");
-
-const heroTitle = document.getElementById("hero-title");
-const heroDescription = document.getElementById("hero-description");
-
-const aboutTitle = document.getElementById("about-title");
-const aboutCopy = document.getElementById("about-copy");
+/* =========================================
+   5. HELPER FUNCTIONS
+========================================= */
 
 const skillsGrid = document.getElementById("skills-grid");
-const skillsLabel = document.getElementById("skills-label");
-const skillsIntro = document.getElementById("skills-intro");
-
 const projectsGrid = document.getElementById("projects-grid");
-const projectsLabel = document.getElementById("projects-label");
-
 const experienceList = document.getElementById("experience-list");
-const filterStatus = document.getElementById("filter-status");
 
+const validFocuses = [
+  "all",
+  "data-analyst",
+  "data-scientist",
+  "ai-ml"
+];
 
-/* RENDER SKILLS */
+let currentFocus = "all";
 
-function renderSkills(skillGroups) {
-  skillsGrid.replaceChildren();
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, character => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  })[character]);
+}
 
-  skillGroups.forEach((group) => {
-    const card = document.createElement("article");
-    card.className = "skill-card";
-
-    const heading = document.createElement("h3");
-    heading.textContent = group.title;
-
-    const tagsContainer = document.createElement("div");
-    tagsContainer.className = "skill-tags";
-
-    group.items.forEach((item) => {
-      const tag = document.createElement("span");
-      tag.textContent = item;
-      tagsContainer.appendChild(tag);
-    });
-
-    card.append(heading, tagsContainer);
-    skillsGrid.appendChild(card);
-  });
+function matchesFocus(item, focus) {
+  return focus === "all" ||
+    item.focus.includes("all") ||
+    item.focus.includes(focus);
 }
 
 
-/* RENDER PROJECTS */
+/* =========================================
+   6. RENDER SKILLS
+========================================= */
+
+function renderSkills(focus) {
+  const visibleSkills = skills.filter(skill =>
+    matchesFocus(skill, focus)
+  );
+
+  skillsGrid.innerHTML = visibleSkills.map(skill => `
+    <article class="skill-card">
+      <h3>${escapeHTML(skill.category)}</h3>
+      <div class="skill-tags">
+        ${skill.items.map(item =>
+          `<span>${escapeHTML(item)}</span>`
+        ).join("")}
+      </div>
+    </article>
+  `).join("");
+}
+
+
+/* =========================================
+   7. RENDER PROJECTS
+========================================= */
 
 function renderProjects(focus) {
-  projectsGrid.replaceChildren();
+  const visibleProjects = projects.filter(project =>
+    matchesFocus(project, focus)
+  );
 
-  const visibleProjects = projects.filter((project) => {
-    return focus === "all" || project.focus.includes(focus);
-  });
-
-  visibleProjects.forEach((project, index) => {
-    const card = document.createElement("article");
-    card.className = "project-card";
-
-    const top = document.createElement("div");
-    top.className = "project-top";
-
-    const number = document.createElement("span");
-    number.className = "project-index";
-    number.textContent = `PROJECT / ${String(index + 1).padStart(2, "0")}`;
-
-    const type = document.createElement("span");
-    type.className = "project-type";
-    type.textContent = project.type;
-
-    top.append(number, type);
-
-    const title = document.createElement("h3");
-    title.textContent = project.name;
-
-    const description = document.createElement("p");
-    description.textContent = project.description;
-
-    const tags = document.createElement("div");
-    tags.className = "project-tags";
-
-    project.tags.forEach((item) => {
-      const tag = document.createElement("span");
-      tag.textContent = item;
-      tags.appendChild(tag);
-    });
-
-    const links = document.createElement("div");
-    links.className = "project-links";
-
-    if (project.github) {
-      links.appendChild(
-        createProjectLink(project.github, "GitHub ↗")
-      );
-    }
+  projectsGrid.innerHTML = visibleProjects.map(project => {
+    const links = [];
 
     if (project.demo) {
-      links.appendChild(
-        createProjectLink(project.demo, "Live Demo ↗")
-      );
+      links.push(`
+        <a href="${escapeHTML(project.demo)}"
+           target="_blank"
+           rel="noopener noreferrer">Live Demo ↗</a>
+      `);
     }
 
-    card.append(top, title, description, tags);
-
-    if (links.children.length > 0) {
-      card.appendChild(links);
+    if (project.github) {
+      links.push(`
+        <a href="${escapeHTML(project.github)}"
+           target="_blank"
+           rel="noopener noreferrer">GitHub ↗</a>
+      `);
     }
 
-    projectsGrid.appendChild(card);
-  });
+    return `
+      <article class="project-card">
+        <span class="project-number">PROJECT ${project.number}</span>
+        <h3>${escapeHTML(project.title)}</h3>
+        <p>${escapeHTML(project.description)}</p>
 
-  projectsLabel.textContent =
-    `${visibleProjects.length} PROJECT${visibleProjects.length === 1 ? "" : "S"}`;
+        <div class="project-tags">
+          ${project.tags.map(tag =>
+            `<span class="project-tag">${escapeHTML(tag)}</span>`
+          ).join("")}
+        </div>
 
-  return visibleProjects.length;
+        ${links.length ? `
+          <div class="project-links">
+            ${links.join("")}
+          </div>
+        ` : ""}
+      </article>
+    `;
+  }).join("");
 }
 
 
-/* CREATE SAFE EXTERNAL LINKS */
-
-function createProjectLink(url, label) {
-  const link = document.createElement("a");
-
-  link.href = url;
-  link.textContent = label;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-
-  return link;
-}
-
-
-/* RENDER EXPERIENCE */
+/* =========================================
+   8. RENDER EXPERIENCE
+========================================= */
 
 function renderExperience(focus) {
-  experienceList.replaceChildren();
+  const visibleExperience = experience.filter(item =>
+    matchesFocus(item, focus)
+  );
 
-  const visibleExperience = experience.filter((item) => {
-    return item.focus.includes("all") ||
-           item.focus.includes(focus);
-  });
+  experienceList.innerHTML = visibleExperience.map(item => `
+    <article class="timeline-item">
+      <h3>${escapeHTML(item.title)}</h3>
+      <p><strong>${escapeHTML(item.organisation)}</strong></p>
+      <p class="timeline-date">${escapeHTML(item.date)}</p>
+      <p>${escapeHTML(item.description)}</p>
+    </article>
+  `).join("");
+}
 
-  visibleExperience.forEach((item) => {
-    const row = document.createElement("article");
-    row.className = "timeline-item";
 
-    const date = document.createElement("div");
-    date.className = "timeline-date";
-    date.textContent = item.date;
+/* =========================================
+   9. UPDATE ABOUT SECTION
+========================================= */
 
-    const details = document.createElement("div");
+function updateAbout(focus) {
+  const data = careerData[focus];
 
-    const title = document.createElement("h3");
-    title.textContent = item.title;
+  document.getElementById("hero-role").textContent = data.role;
+  document.getElementById("hero-description").textContent = data.description;
+  document.getElementById("about-heading").textContent = data.aboutHeading;
+  document.getElementById("about-description").textContent =
+    data.aboutDescription;
+}
 
-    const organization = document.createElement("div");
-    organization.className = "timeline-org";
-    organization.textContent = item.organization;
 
-    const description = document.createElement("p");
-    description.textContent = item.description;
+/* =========================================
+   10. UPDATE SELECTED BUTTON
+========================================= */
 
-    details.append(title, organization, description);
-    row.append(date, details);
+function updateSelectedButton(focus) {
+  document.querySelectorAll(".career-tab").forEach(button => {
+    const isSelected = button.dataset.focus === focus;
 
-    experienceList.appendChild(row);
+    button.classList.toggle("active", isSelected);
+    button.setAttribute("aria-pressed", String(isSelected));
   });
 }
 
 
-/* UPDATE ABOUT HEADING */
+/* =========================================
+   11. UPDATE URL
+========================================= */
 
-function updateAboutHeading(focus) {
-  const headings = {
-    all: "Analytical thinking.<br><span>Practical building.</span>",
-    "data-analyst": "Curious about data.<br><span>Focused on impact.</span>",
-    "data-scientist": "Exploring patterns.<br><span>Testing predictions.</span>",
-    "ai-ml": "Engineering ideas.<br><span>Building intelligent tools.</span>"
-  };
-
-  aboutTitle.innerHTML = headings[focus];
-}
-
-
-/* UPDATE URL */
-
-function updateCareerURL(focus) {
+function updateURL(focus) {
   const url = new URL(window.location.href);
 
   if (focus === "all") {
@@ -502,66 +375,52 @@ function updateCareerURL(focus) {
     url.searchParams.set("focus", focus);
   }
 
-  window.history.pushState({ focus }, "", url);
+  window.history.pushState(
+    { focus },
+    "",
+    url.pathname + url.search + url.hash
+  );
 }
 
 
-/* MAIN CAREER FILTER */
+/* =========================================
+   12. CHANGE CAREER FOCUS
+========================================= */
 
-function setFocus(focus, updateURL = true) {
-  if (!Object.prototype.hasOwnProperty.call(careerData, focus)) {
+function setFocus(focus, updateHistory = true) {
+  if (!validFocuses.includes(focus)) {
     focus = "all";
   }
 
-  const data = careerData[focus];
+  currentFocus = focus;
 
-  heroTitle.innerHTML = data.title;
-  heroDescription.textContent = data.description;
-
-  aboutCopy.textContent = data.about;
-
-  skillsIntro.textContent = data.skillsIntro;
-  skillsLabel.textContent = focusLabels[focus].toUpperCase();
-
-  updateAboutHeading(focus);
-
-  renderSkills(data.skills);
-
-  const projectCount = renderProjects(focus);
-
+  updateSelectedButton(focus);
+  updateAbout(focus);
+  renderSkills(focus);
+  renderProjects(focus);
   renderExperience(focus);
 
-  careerTabs.forEach((tab) => {
-    const isActive = tab.dataset.focus === focus;
-
-    tab.classList.toggle("active", isActive);
-    tab.setAttribute("aria-pressed", String(isActive));
-  });
-
-  if (focus === "all") {
-    filterStatus.textContent =
-      `Showing the complete portfolio · ${projectCount} projects`;
-  } else {
-    filterStatus.textContent =
-      `Showing ${focusLabels[focus]} content · ${projectCount} relevant projects`;
-  }
-
-  if (updateURL) {
-    updateCareerURL(focus);
+  if (updateHistory) {
+    updateURL(focus);
   }
 }
 
 
-/* CAREER TAB EVENTS */
+/* =========================================
+   13. CAREER BUTTON EVENTS
+========================================= */
 
-careerTabs.forEach((tab) => {
-  tab.addEventListener("click", () => {
-    setFocus(tab.dataset.focus);
+document.querySelectorAll(".career-tab").forEach(button => {
+  button.addEventListener("click", () => {
+    const selectedFocus = button.dataset.focus;
+    setFocus(selectedFocus);
   });
 });
 
 
-/* BROWSER BACK AND FORWARD SUPPORT */
+/* =========================================
+   14. BROWSER BACK / FORWARD
+========================================= */
 
 window.addEventListener("popstate", () => {
   const params = new URLSearchParams(window.location.search);
@@ -571,36 +430,42 @@ window.addEventListener("popstate", () => {
 });
 
 
-/* MOBILE NAVIGATION */
+/* =========================================
+   15. MOBILE NAVIGATION
+========================================= */
 
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
 
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-});
-
-navLinks.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
   });
-});
+
+  navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+}
 
 
-/* FOOTER YEAR */
+/* =========================================
+   16. FOOTER YEAR
+========================================= */
 
-document.getElementById("year").textContent =
+document.getElementById("current-year").textContent =
   new Date().getFullYear();
 
 
-/* INITIAL PAGE LOAD
-   Opens the career view contained in the URL.
-*/
+/* =========================================
+   17. INITIALISE PORTFOLIO
+========================================= */
 
 const initialParams = new URLSearchParams(window.location.search);
-const initialFocus = initialParams.get("focus") || "all";
+const requestedFocus = initialParams.get("focus") || "all";
 
-setFocus(initialFocus, false);
+setFocus(requestedFocus, false);
