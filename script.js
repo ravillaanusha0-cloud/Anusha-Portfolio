@@ -177,6 +177,16 @@ const projects = [
     github: "https://github.com/ravillaanusha0-cloud/CodeRead"
   },
   {
+    number: "10",
+    title: "Predictive Maintenance & Anomaly Detection Pipeline",
+    description:
+      "A hybrid anomaly detection pipeline combining Median/MAD statistical thresholds with Isolation Forest, rolling-window feature engineering and drift simulation, presented through a Streamlit and Plotly dashboard.",
+    tags: ["Python", "Pandas", "Scikit-learn", "Anomaly Detection", "Streamlit", "Plotly"],
+    focus: ["data-scientist", "ai-ml"],
+    demo: "https://predictive-maintenance-pipeline-cequgthd6djedilavjxizd.streamlit.app/",
+    github: "https://github.com/ravillaanusha0-cloud/Predictive-Maintenance-Pipeline"
+  },
+  {
     number: "09",
     title: "Indic Hybrid RAG Evaluation",
     description:
