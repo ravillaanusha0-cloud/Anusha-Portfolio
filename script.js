@@ -134,7 +134,7 @@ const projects = [
       "A movie recommendation application using TF-IDF and cosine similarity to identify movies with similar content.",
     tags: ["Python", "NLP", "TF-IDF", "Cosine Similarity", "Streamlit"],
     focus: ["data-scientist", "ai-ml"],
-    demo: "https://cinemuse-4hdafnajlbhff7rg8hhskc.streamlit.app/",
+    demo: "https://cinemuse-4hdafnajlbhff7rg8hhskc5.streamlit.app/",
     github: "https://github.com/ravillaanusha0-cloud/CineMuse"
   },
   {
