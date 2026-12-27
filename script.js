@@ -50,44 +50,49 @@ const careerData = {
 
 const skills = [
   {
-    category: "Programming",
-    items: ["Python", "SQL", "HTML", "CSS", "JavaScript"],
-    focus: ["data-analyst", "data-scientist", "ai-ml"]
+    category: "Programming & Computer Science",
+    items: ["Python", "SQL", "JavaScript", "HTML", "CSS", "OOP", "Data Structures", "Algorithms"],
+    focus: ["all"]
   },
   {
-    category: "Data Analysis",
-    items: ["Pandas", "NumPy", "Excel", "Data Cleaning", "EDA"],
+    category: "Data Analytics",
+    items: ["Pandas", "NumPy", "Advanced Excel", "Pivot Tables", "Data Cleaning", "Data Validation", "Exploratory Data Analysis", "Statistics"],
     focus: ["data-analyst", "data-scientist"]
   },
   {
-    category: "Data Visualisation",
-    items: ["Tableau", "Plotly", "Streamlit"],
+    category: "Business Intelligence & Visualisation",
+    items: ["Power BI", "Tableau", "Plotly", "Streamlit", "Dashboard Development", "Data Visualisation"],
     focus: ["data-analyst", "data-scientist"]
   },
   {
-    category: "Databases",
-    items: ["SQL", "MySQL", "SQLite"],
+    category: "Databases & SQL",
+    items: ["MySQL", "SQLite", "Joins", "CTEs", "Window Functions", "Query Optimisation"],
     focus: ["data-analyst", "data-scientist", "ai-ml"]
   },
   {
     category: "Machine Learning",
-    items: ["Scikit-learn", "Regression", "Classification", "Model Evaluation"],
+    items: ["Scikit-learn", "Regression", "Classification", "Feature Engineering", "Isolation Forest", "Anomaly Detection", "Model Evaluation"],
     focus: ["data-scientist", "ai-ml"]
   },
   {
-    category: "AI & Deep Learning",
-    items: ["TensorFlow", "Computer Vision", "OpenCV"],
+    category: "Deep Learning & NLP",
+    items: ["TensorFlow", "DistilBERT", "Natural Language Processing", "Sentiment Analysis", "TF-IDF", "Cosine Similarity", "OpenCV", "Computer Vision"],
+    focus: ["data-scientist", "ai-ml"]
+  },
+  {
+    category: "Generative AI & Retrieval",
+    items: ["LLM API Integration", "Retrieval-Augmented Generation (RAG)", "BM25", "Hybrid Retrieval", "Reciprocal Rank Fusion (RRF)", "Source Citations"],
     focus: ["ai-ml"]
   },
   {
-    category: "Development Tools",
-    items: ["Git", "GitHub", "VS Code", "Jupyter Notebook"],
-    focus: ["data-analyst", "data-scientist", "ai-ml"]
+    category: "Backend & APIs",
+    items: ["FastAPI", "Django", "REST APIs", "JSON", "Streamlit Applications"],
+    focus: ["data-scientist", "ai-ml"]
   },
   {
-    category: "Computer Science",
-    items: ["OOP", "Data Structures", "Algorithms"],
-    focus: ["data-scientist", "ai-ml"]
+    category: "Developer Tools & Testing",
+    items: ["Git", "GitHub", "VS Code", "Jupyter Notebook", "pytest", "Unit Testing"],
+    focus: ["data-analyst", "data-scientist", "ai-ml"]
   }
 ];
 
