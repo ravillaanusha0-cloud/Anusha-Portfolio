@@ -170,6 +170,16 @@ const projects = [
       "A data-focused portfolio project exploring analytical problem-solving and data-driven insights.",
     tags: ["Data", "Analytics", "Problem Solving"],
     focus: ["data-analyst", "data-scientist"]
+  },
+  {
+    number: "09",
+    title: "Indic Hybrid RAG Evaluation",
+    description:
+      "A multilingual retrieval-augmented question-answering application for English, Telugu, Kannada and Hindi, combining BM25, character n-gram similarity and Reciprocal Rank Fusion with extractive answers and source citations.",
+    tags: ["Python", "NLP", "RAG", "BM25", "RRF", "FastAPI", "Streamlit"],
+    focus: ["data-scientist", "ai-ml"],
+    demo: "https://indic-hybrid-rag-evaluation-tfnmfpdgyzaq3dvv9xgsib.streamlit.app/",
+    github: "https://github.com/ravillaanusha0-cloud/Indic-Hybrid-Rag-Evaluation"
   }
 ];
 
