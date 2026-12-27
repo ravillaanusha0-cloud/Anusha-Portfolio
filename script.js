@@ -124,7 +124,8 @@ const projects = [
       "An interactive dashboard designed to explore payment success performance and communicate key payment metrics.",
     tags: ["Python", "Data Analysis", "Dashboard", "Streamlit"],
     focus: ["data-analyst"],
-    demo: "https://payment-success-analytics-jhodj3mtqgs3e4rz5p7jts.streamlit.app/"
+    demo: "https://payment-success-analytics-jhodj3mtqgs3e4rz5p7jts.streamlit.app/",
+    github: "https://github.com/ravillaanusha0-cloud/Payment-Success-Analytics"
   },
   {
     number: "04",
@@ -143,7 +144,8 @@ const projects = [
       "A sentiment analysis project exploring opinions and patterns in mobile application reviews.",
     tags: ["Python", "NLP", "Sentiment Analysis"],
     focus: ["data-scientist", "ai-ml"],
-    demo: "https://sentimentanalysis-fzcdycqkzp3mf7kegyzmgo.streamlit.app/"
+    demo: "https://sentimentanalysis-fzcdycqkzp3mf7kegyzmgo.streamlit.app/",
+    github: "https://github.com/ravillaanusha0-cloud/Sentiment_Analysis"
   },
   {
     number: "06",
@@ -152,7 +154,8 @@ const projects = [
       "A retail analytics dashboard designed to explore sales performance and present business insights visually.",
     tags: ["Data Analysis", "Tableau", "Data Visualisation"],
     focus: ["data-analyst", "data-scientist"],
-    demo: "https://public.tableau.com/app/profile/r.anusha2337/viz/RetailSalesAnalyticsDashboard_17980143487270/RetailSalesPerformanceDashboard"
+    demo: "https://public.tableau.com/app/profile/r.anusha2337/viz/RetailSalesAnalyticsDashboard_17980143487270/RetailSalesPerformanceDashboard",
+    github: "https://github.com/ravillaanusha0-cloud/Retail-Sales-Analysis"
   },
   {
     number: "07",
@@ -165,11 +168,13 @@ const projects = [
   },
   {
     number: "08",
-    title: "DataMind",
+    title: "CodeRead – AI Code Explainer",
     description:
-      "A data-focused portfolio project exploring analytical problem-solving and data-driven insights.",
-    tags: ["Data", "Analytics", "Problem Solving"],
-    focus: ["data-analyst", "data-scientist"]
+      "An AI-powered code explanation tool that helps users understand source code through a web interface, with support for multiple AI providers and structured JSON responses.",
+    tags: ["Python", "Generative AI", "LLM APIs", "JSON", "Web Development"],
+    focus: ["ai-ml"],
+    demo: "https://ravillaanusha0-cloud.github.io/CodeRead/",
+    github: "https://github.com/ravillaanusha0-cloud/CodeRead"
   },
   {
     number: "09",
